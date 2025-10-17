@@ -1,0 +1,19 @@
+lol
+
+
+
+
+git reset hash
+-------------- --mixed
+-------------- --soft
+-------------- --hard
+
+
+
+
+branching 
+git branch : pour afficher la current branch 
+git branch -M old-name new-name : pour renommer le branch 
+git branch -d branch-name : pour supprimer un branch avec son nom
+git switch -c branch-name : creer branch et le rentreer 
+
